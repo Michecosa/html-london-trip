@@ -2,7 +2,7 @@
 
 Esercizio realizzato come parte della lezione di oggi. L'obiettivo è riprodurre il layout fornito utilizzando i tag HTML studiati in classe.
 
-🌐 [Apri la versione online](https://michecosa.github.io/boolean-exercises/html-london-trip)
+🌐 [Apri la versione online](https://michecosa.github.io/html-london-trip)
 
 <br>
 
